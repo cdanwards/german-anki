@@ -1,0 +1,30 @@
+{
+  "name": "german-verbs-anki",
+  "version": "1.0.0",
+  "description": "Script to scrape German verbs and generate Anki cards",
+  "main": "commonVerbsScript.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx commonVerbsScript.ts",
+    "build": "tsc",
+    "dev": "tsx watch commonVerbsScript.ts"
+  },
+  "dependencies": {
+    "jsdom": "^24.0.0",
+    "p-limit": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "german",
+    "verbs",
+    "anki",
+    "language-learning",
+    "scraping"
+  ],
+  "author": "dan",
+  "license": "MIT"
+}
